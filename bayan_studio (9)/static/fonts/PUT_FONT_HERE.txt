@@ -1,0 +1,3 @@
+Put your licensed AH Moharram Bold font file in this folder, named exactly:
+    AH-Moharram-Bold.ttf
+Without it, Arabic text uses the installed copy (if any) or El Messiri.
